@@ -1,0 +1,11 @@
+steps:
+  - id: reconcile
+    use: accounting-public/bank-reconciliation@1.0.0
+    with: {bank: "${{ inputs.bank_csv }}", ledger: "${{ inputs.stripe_payouts_csv }}"}
+    run: "python3 code/reconcile.py \"${LP_IN_BANK:-outcome/fixtures/bank.csv}\" \"${LP_IN_LEDGER:-outcome/fixtures/ledger.csv}\""
+  - id: pnl
+    use: accounting-public/financial-statements@1.0.0
+    with: {tb: "${{ inputs.trial_balance_csv }}"}
+    run: "python3 code/statements.py \"${LP_IN_TB:-outcome/fixtures/tb.csv}\""
+  - id: report
+    use: documents-public/report@1.0.0

@@ -1,0 +1,7 @@
+checks:
+  - name: report-pdf
+    run: "test -s ../../documents-public/report/outcome/out/report.pdf && echo ok"
+    expect_regex: "ok"
+  - name: result
+    run: "echo \"RESULT pdf=$(cd ../../documents-public/report/outcome/out && pwd)/report.pdf net_income=$(cd ../../accounting-public/financial-statements && python3 code/statements.py ${LP_IN_TRIAL_BALANCE_CSV:-outcome/fixtures/tb.csv} | awk '/^net_income/{print $2}')\""
+    expect_regex: "RESULT pdf=/.+report\\.pdf net_income=-?[0-9.]+"

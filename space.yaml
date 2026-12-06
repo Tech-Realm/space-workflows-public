@@ -1,0 +1,9 @@
+id: workflows-public
+title: "Workflows (public packs)"
+category: agents-ai
+category_title: "Agents & AI"
+visibility: public-approved
+owner: waleed
+description: "Public packs from the workflows space: 14 reviewed public-candidate packs."
+license: MIT
+env: []

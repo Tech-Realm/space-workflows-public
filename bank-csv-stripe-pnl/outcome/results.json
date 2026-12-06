@@ -1,0 +1,78 @@
+{
+  "1.0.0": {
+    "at": "2026-12-04",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 0.18
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T10:30:08",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "lp-workflow",
+        "run": "r_e3196a7989",
+        "secs": 0.01
+      },
+      {
+        "at": "2026-12-04T10:35:53",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "lp-workflow",
+        "run": "r_f66c9aabf8",
+        "secs": 0.01
+      },
+      {
+        "at": "2026-12-04T10:35:53",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "lp-workflow",
+        "run": "r_a2cb0ccb88",
+        "secs": 0.01
+      },
+      {
+        "at": "2026-12-04T18:15:10",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "lp-workflow",
+        "run": "r_e9494dc721",
+        "secs": 0.19
+      },
+      {
+        "at": "2026-12-04T18:15:10",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "lp-workflow",
+        "run": "r_545c688c02",
+        "secs": 0.18
+      },
+      {
+        "at": "2026-12-04T18:15:11",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "lp-workflow",
+        "run": "r_fea0d74c5c",
+        "secs": 0.67
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 2,
+    "reliability": {
+      "ok": 6,
+      "total": 6
+    },
+    "route": "lp-workflow",
+    "run": "r_fea0d74c5c",
+    "secs": 0.67,
+    "total": 2
+  }
+}
