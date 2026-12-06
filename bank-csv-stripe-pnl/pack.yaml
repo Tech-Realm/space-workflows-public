@@ -18,7 +18,7 @@ level: L2
 outcome_id: bank-csv-stripe-pnl
 outcome: "Reconcile a bank CSV against Stripe payouts and produce a P&L report PDF"
 inputs: "see spec/SPEC.md"
-compute: "local Mac unless a step's route says GPU/VPS"
+compute: "local Mac unless a step's route says GPU/global compute"
 domain_knowledge: "the step packs' specs"
 compatibility: "macOS 15+ (author machine)"
 evidence: "outcome/results.json (run r_a2cb0ccb88, route lp-workflow, 2026-12-04; 1 checks passed)"
